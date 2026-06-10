@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.$py.class
+*.so
+.Python
+python-env/
+venv/
+env/
+ENV/
+
+# Virtual environment
+venv/
+ENV/
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Data and generated files
+dataset/
+processed/
+models/
+*.h5
+*.npy
+*.npz
+
+# Large model files
+shape_predictor_68_face_landmarks.dat
+shape_predictor_68_face_landmarks.dat.bz2
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Notebook checkpoints
+.ipynb_checkpoints/
